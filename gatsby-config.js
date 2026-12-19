@@ -5,7 +5,7 @@ module.exports = {
     title: 'Arqam Zaryab',
     description:
       'Arqam Zaryab is a Software Engineering student and full-stack developer specializing in building modern, responsive web applications.',
-    siteUrl: 'https://portfolio-w4wr.vercel.app', // No trailing slash allowed!
+    siteUrl: 'https://arqam-zaryab.vercel.app', // No trailing slash allowed!
     image: '/og.png', // Path to your image you placed in the 'static' folder
     twitterUsername: '@ArqamZarya37747',
   },
