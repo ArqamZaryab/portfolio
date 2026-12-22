@@ -1,6 +1,6 @@
 {
   "framework": null,
   "installCommand": "npm install --legacy-peer-deps",
-  "buildCommand": "GATSBY_TELEMETRY_DISABLED=1 NODE_OPTIONS=--openssl-legacy-provider npm run build",
+  "buildCommand": "rm -rf public .cache && GATSBY_TELEMETRY_DISABLED=1 NODE_OPTIONS=--openssl-legacy-provider npm run build",
   "outputDirectory": "public"
 }
